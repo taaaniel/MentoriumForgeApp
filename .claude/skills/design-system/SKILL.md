@@ -1,0 +1,7 @@
+---
+name: design-system
+description: Implement or review Mentorium Forge design tokens, themes, reusable UI and responsive layouts.
+---
+# design-system
+
+Read the approved Figma nodes and design manifest before changing UI. Use semantic tokens with primitive aliases and component tokens only where needed. Keep Victorian branding: ivory, brass, deep teal, dark brown, restrained ornament, robot in top hat with book. Reference palette is provisional until approved: #173D40, #326F70, #B88136, #D5A452, #96551F, #382319, #F4E4C8, #FCF8F1, #FFFCF7. Verify contrast rather than assuming gold text is accessible. Keep typography, spacing, radius and elevation centralized; use logical native units, not rem or CSS. Support light/dark themes and future civilization assets without changing learning data. Use compact (<600), medium (600–1023), expanded (>=1024) as provisional width thresholds; validate against Figma. Mobile bottom bar, tablet adaptive rail/master-detail, future desktop sidebar. Respect safe areas, font scaling, long Polish strings, 44pt iOS / 48dp Android targets and reduced motion. Reuse existing primitives; separate styles and types where useful. No hardcoded brand colors in components. Document token changes and migration impact. Do not invent missing designs: flag as pending approval. Definition of done: approved reference, token mapping, relevant states, stories, tests, independent QA.

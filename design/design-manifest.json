@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "figmaFileKey": "OFUtwecR8agRQOvjxKxjzt",
+  "updated": "2026-12-03",
+  "approvalStatuses": [
+    "pending-user-approval",
+    "approved",
+    "changes-requested",
+    "deprecated"
+  ],
+  "notes": "Only real Figma node IDs read via Figma MCP. No node is approved until the user says so. route=null for components not bound to a screen. Field list follows design/design-manifest.example.json.",
+  "entries": [
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22803",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22803",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=primary;state=default;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--primary",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22806",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22806",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=secondary;state=default;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--secondary",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22809",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22809",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=outline;state=default;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--outline",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22812",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22812",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=ghost;state=default;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--ghost",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22815",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22815",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=destructive;state=default;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--destructive",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22818",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22818",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=primary;state=hover;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--hover",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22821",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22821",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=primary;state=pressed;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--pressed",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22824",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22824",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=primary;state=focused;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--focused",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22827",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22827",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=primary;state=disabled;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--disabled",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22830",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22830",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=primary;state=loading;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--loading",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22833",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22833",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=primary;state=offline;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--offline",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22836",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22836",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=primary;state=success;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--success",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22839",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22839",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=primary;state=default;size=small",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--small",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": null,
+      "figmaNodeId": "4:22842",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-22842",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "light",
+      "state": "kind=primary;state=default;size=large",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--large",
+      "route": null,
+      "referenceScreenshot": "design/references/components/button__4-22845__light.png",
+      "qaStatus": "pending"
+    },
+    {
+      "component": "Button",
+      "screen": "Screen / Mobile / Dashboard · Dark (4:23909)",
+      "figmaNodeId": "4:23961",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-23961",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android",
+        "web-storybook"
+      ],
+      "viewport": "component",
+      "theme": "dark",
+      "state": "kind=primary;state=default;size=medium",
+      "sourceFile": "src/design-system/components/atoms/Button/Button.tsx",
+      "storyId": "atoms-button--dark-theme",
+      "route": null,
+      "referenceScreenshot": "design/references/mobile/dashboard__4-23909__dark__393.png",
+      "qaStatus": "pending"
+    }
+  ],
+  "screens": [
+    {
+      "screen": "Screen / Mobile / Dashboard",
+      "figmaNodeId": "4:23314",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-23314",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android"
+      ],
+      "viewport": "390x844",
+      "theme": "light",
+      "route": null,
+      "sourceFile": null,
+      "storyId": null,
+      "referenceScreenshot": "design/references/mobile/dashboard__4-23314__light__390.png",
+      "implementationStatus": "not-started"
+    },
+    {
+      "screen": "Screen / Mobile / Dashboard · Dark",
+      "figmaNodeId": "4:23909",
+      "figmaUrl": "https://www.figma.com/design/OFUtwecR8agRQOvjxKxjzt?node-id=4-23909",
+      "designVersion": "figma-2026-12-03",
+      "approvalStatus": "pending-user-approval",
+      "platform": [
+        "ios",
+        "android"
+      ],
+      "viewport": "393x852",
+      "theme": "dark",
+      "route": null,
+      "sourceFile": null,
+      "storyId": null,
+      "referenceScreenshot": "design/references/mobile/dashboard__4-23909__dark__393.png",
+      "implementationStatus": "not-started"
+    }
+  ],
+  "assets": [
+    {
+      "asset": "arrow-right",
+      "figmaNodeId": "13:609",
+      "file": "design/assets/icons/arrow-right.svg",
+      "runtime": "src/design-system/icons/registry.ts",
+      "exported": "2026-12-03"
+    }
+  ],
+  "tokens": {
+    "snapshot": "design/tokens/figma-variables.snapshot.json",
+    "sourceNodes": [
+      "4:25619",
+      "4:25635",
+      "4:25738",
+      "4:22845",
+      "4:23314",
+      "4:23909"
+    ]
+  }
+}

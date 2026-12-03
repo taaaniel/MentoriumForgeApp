@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "entries": [],
+  "exampleFields": [
+    "component",
+    "screen",
+    "figmaNodeId",
+    "figmaUrl",
+    "designVersion",
+    "approvalStatus",
+    "platform",
+    "viewport",
+    "theme",
+    "state",
+    "sourceFile",
+    "storyId",
+    "route",
+    "referenceScreenshot"
+  ]
+}
