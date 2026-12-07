@@ -4,25 +4,35 @@ import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
+import { AppServicesProvider } from '@/app-services';
 import { ThemeProvider, useDesignSystemFonts, useTheme } from '@/design-system';
+import { AppNavigationFrame, BootError, BootSplash, StoredThemeProvider } from '@/features/shell';
+import { useNotificationRouting } from '@/notifications';
 
 SplashScreen.preventAutoHideAsync();
 
 function ThemedStack() {
   const theme = useTheme();
+  useNotificationRouting();
   return (
     <>
       <StatusBar style={theme.scheme === 'dark' ? 'light' : 'dark'} />
-      <Stack
-        screenOptions={{
-          headerShown: false,
-          contentStyle: { backgroundColor: theme.colors.background.default },
-        }}
-      />
+      <AppNavigationFrame>
+        <Stack
+          screenOptions={{
+            headerShown: false,
+            contentStyle: { backgroundColor: theme.colors.background.default },
+          }}
+        />
+      </AppNavigationFrame>
     </>
   );
 }
 
+/**
+ * Root: fonts → safe area → OS theme (boot screens) → services (SQLite boot) →
+ * stored theme preference → stack navigator.
+ */
 export default function RootLayout() {
   const [fontsLoaded, fontError] = useDesignSystemFonts();
 
@@ -39,7 +49,14 @@ export default function RootLayout() {
   return (
     <SafeAreaProvider>
       <ThemeProvider preference="system">
-        <ThemedStack />
+        <AppServicesProvider
+          loading={<BootSplash />}
+          renderError={(message, retry) => <BootError message={message} onRetry={retry} />}
+        >
+          <StoredThemeProvider>
+            <ThemedStack />
+          </StoredThemeProvider>
+        </AppServicesProvider>
       </ThemeProvider>
     </SafeAreaProvider>
   );

@@ -55,7 +55,7 @@ export interface ButtonProps extends Omit<PressableProps, OwnedPressableProps> {
   readonly kind?: ButtonKind;
   /** @default 'medium' */
   readonly size?: ButtonSize;
-  /** Trailing decorative arrow. @default true */
+  /** Trailing decorative arrow ("advance"). @default true for kind 'primary', false otherwise */
   readonly showArrow?: boolean;
   readonly disabled?: boolean;
   /** Busy: shows a spinner, keeps the label, blocks duplicate submission. */

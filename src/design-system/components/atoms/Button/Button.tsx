@@ -69,7 +69,7 @@ export function Button({
   onClick,
   kind = 'primary',
   size = 'medium',
-  showArrow = true,
+  showArrow: showArrowProp,
   disabled = false,
   loading = false,
   offline = false,
@@ -87,6 +87,8 @@ export function Button({
   onBlur,
   ...pressableProps
 }: ButtonProps) {
+  // Arrow signals "advance"; by default only the primary call to action shows it (SCR-QA cross-cutting).
+  const showArrow = showArrowProp ?? kind === 'primary';
   const theme = useTheme();
   const styles = getButtonStyles(theme);
 
@@ -197,6 +199,8 @@ export function Button({
           style={styles.accessory}
           accessibilityElementsHidden
           importantForAccessibility="no-hide-descendants"
+          // Web: hide RN-web's nested role="progressbar"; the button exposes aria-busy (BTN-QA-09).
+          aria-hidden
         >
           <ActivityIndicator
             style={styles.spinner}

@@ -38,7 +38,7 @@ docs/                       architecture, design system, guidelines, progress, Q
 reports/design-qa/          QA reports written by design-qa-agent
 ```
 
-Not yet present (future, outside this task): domain/application logic, local storage (SQLite), AI provider adapters, FSRS scheduling. Keep them outside `src/design-system/` (e.g. `src/features/*`, `src/domain/*`, `src/data/*`) — the design system must not depend on business logic.
+Application features live in `src/features/`, composed via `src/app-services/` over `src/domain/` and local SQLite repositories in `src/data/`. Voice and text use the same conversation service and message store. Voice input defaults to the OS recognizer via the Expo native plugin. The recognized text goes through the conversation service, and a settled voice turn refreshes the open chat from the message store. The flashcard UI delegates review scheduling and storage to the existing FSRS service and records study time in the activity repository when leaving the review screen. The Nauka tab owns a nested stack for `/learn` and `/flashcards/*`, so those routes share the main tab bar or tablet rail. The root navigation frame uses the same component on detail routes outside the tabs, preserving those routes’ stack history and providing direct links back to the main destinations.
 
 ## Decisions
 

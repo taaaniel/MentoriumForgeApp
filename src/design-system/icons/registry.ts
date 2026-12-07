@@ -1,3 +1,7 @@
+import { atomsAGlyphs } from './glyphs/atomsA';
+import { moleculesM1Glyphs } from './glyphs/moleculesM1';
+import { navigationGlyphs } from './glyphs/navigation';
+
 /**
  * Icon registry. Path data is copied verbatim from SVGs exported from Figma
  * (originals kept in design/assets/icons/ for provenance). Colour is applied at
@@ -11,6 +15,9 @@ export interface IconGlyph {
 }
 
 export const iconRegistry = {
+  ...atomsAGlyphs,
+  ...moleculesM1Glyphs,
+  ...navigationGlyphs,
   /** Figma "Icon / arrow" (node 13:609), Button trailing glyph 18 px (I13:719;13:610). */
   'arrow-right': {
     viewBox: 18,

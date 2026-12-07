@@ -37,3 +37,18 @@ Automatic fix loops used: **1 of 2**. Remaining items are user decisions.
 
 ## Known issues
 - `npm run storybook` (Vite dev server): FIXED 2026-12-03. Shims in `.storybook/shims/` (empty `ts-declarations/global`, react-native-svg `NativeSvg*Module` stub, `node:async_hooks` stub, ESM assets-registry) wired via a Vite resolve plugin + esbuild optimizeDeps plugin in `.storybook/main.ts`; `expo-modules-core`, `expo-font`, `expo-asset` excluded from pre-bundling. Verified: headless Chrome render of `atoms-button--large`, no console errors.
+
+
+## 2026-12-04 — atoms & molecules audit 1
+Report: `reports/design-qa/2026-12-04-atoms-molecules.md`. Fix loop 1 applied for DS-QA-01..09 (IconButton glyph layering, Input readonly on web, transparent tile PNGs, Space key on selection controls, Switch min width, EmptyState heading level, story widths, Badge web a11y, ListItem current/pressed). Web re-test: PENDING. iOS/Android: NOT VERIFIED. Open design decisions D01–D12 listed in the report.
+
+## 2026-12-04 — atoms + molecules audit (reports/design-qa/2026-12-04-atoms-molecules.md)
+- Web audit: 6 FAIL, 7 PASS WITH MINOR ISSUES, 3 PASS. iOS/Android NOT VERIFIED.
+- Fix loop 1 applied for DS-QA-01..09 + BTN-QA-09 (unit-tested; browser re-capture pending in the grouped screen QA).
+- Open user decisions: D01 unicode indicators (Checkbox/Radio/Switch), D02 Switch track, D03 Skeleton chip, D04 missing hover/pressed/disabled variants, D05 off-scale sizes (radius 10 etc.), D06 card vs tile, D07 EmptyState/ErrorMessage icons/colour, D08 control border contrast < 3:1, D09 Badge warning≈offline, D10 indeterminate ProgressBar, D11 RadioGroup, BTN-QA-04 offline button focusability.
+
+## 2026-12-04 — screens audit (reports/design-qa/2026-12-04-screens.md), iOS simulator only
+- FAIL: /agents, /conversation, /calendar, /flashcards; others PASS WITH MINOR ISSUES; populated feedback, review, Android, device, tablet NOT VERIFIED.
+- Fix loop 1 applied (verified on simulator): Button arrow only on `primary` by default (cross-cutting, fixes "Wstecz →", calendar ‹/›, "Edytuj →", "Dodaj dostawcę →" …); app navigation hidden in `/conversation` (SCR-QA-05); Context Inspector renders Markdown as plain text (SCR-QA-08); single "Nowa fiszka" button (SCR-QA-15).
+- Open (minor): SCR-QA-04 "Więcej" alone on a row, 10 memory filter chips density, 11 habit "Aktywny" pill, 13 calendar "+" / day cell size, 14 stats empty hint, 16 flashcards dark disabled contrast (re-capture).
+- User decisions: SCR-QA-01 (Miasto tab/City card out of MVP; dashboard ring vs bar; /flashcards opens on decks vs review; agent card whole-card tap vs action buttons).

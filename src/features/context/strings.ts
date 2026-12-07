@@ -1,0 +1,27 @@
+/** User-facing copy for the Context Inspector (PL; EN later). No Figma frame: pending design. */
+export const contextStrings = {
+  eyebrow: 'Inspektor kontekstu',
+  titlePreview: 'Kontekst następnej sesji',
+  titleConversation: 'Kontekst rozmowy',
+  subtitle: 'Tak wygląda to, co agent dostaje przed odpowiedzią. Tokeny są szacunkowe (ok. 4 znaki = 1 token).',
+  back: 'Wstecz',
+  loading: 'Ładowanie kontekstu',
+  loadError: 'Nie udało się zbudować kontekstu',
+  retry: 'Spróbuj ponownie',
+  totals: 'Łącznie',
+  tokensOf: (used: number, budget: number) => `${used} / ${budget} tokenów`,
+  budgetLabel: 'Wykorzystanie budżetu kontekstu',
+  system: 'Prompt systemowy',
+  overBudget: 'Przekroczono budżet — nawet wymagane sekcje nie mieszczą się w limicie.',
+  dropped: (n: number) => `Pominięte elementy: ${n}`,
+  sectionMeta: (priority: number, tokens: number, required: boolean) =>
+    `Priorytet ${priority} · ${tokens} tok.${required ? ' · wymagana' : ''}`,
+  droppedHeader: 'Pominięte (budżet):',
+  emptySection: 'Brak elementów.',
+  history: 'Historia rozmowy',
+  historyIncluded: (n: number, tokens: number) => `Wysłane wiadomości: ${n} (${tokens} tok.)`,
+  historyWindow: (n: number) => `Poza oknem: ${n}`,
+  historyBudget: (n: number) => `Pominięte przez budżet: ${n}`,
+  historySkipped: (n: number) => `Nieukończone (nie wysyłane): ${n}`,
+  itemTokens: (n: number) => `${n} tok.`,
+} as const;

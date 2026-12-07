@@ -137,6 +137,14 @@ describe('Button', () => {
     expect(screen.queryByTestId('cta-arrow')).not.toBeOnTheScreen();
   });
 
+  it('hides the arrow by default on non-primary kinds unless requested', async () => {
+    const { rerender } = await renderButton(<Button label="Wstecz" kind="ghost" testID="b" />);
+    expect(screen.queryByTestId('b-arrow')).not.toBeOnTheScreen();
+
+    await rerender(<Button label="Dalej" kind="outline" testID="b" showArrow />);
+    expect(screen.getByTestId('b-arrow')).toBeOnTheScreen();
+  });
+
   it('adds an overridable offline hint', async () => {
     const { rerender } = await renderButton(<Button label="Kontynuuj" offline />);
     expect(screen.getByRole('button')).toHaveProp('accessibilityHint', BUTTON_OFFLINE_HINT);
@@ -300,5 +308,13 @@ describe.each([
     expect(styles.focusRing).toMatchObject({ outlineColor: t.focusRingColor, outlineWidth: t.focusRingWidth });
     expect(styles.label).toMatchObject(theme.typography.labelMedium);
     expect(styles.labelLarge).toMatchObject(theme.typography.labelLarge);
+  });
+});
+
+describe('Button loading spinner a11y (BTN-QA-09)', () => {
+  it('hides the spinner wrapper from assistive tech, including on web', async () => {
+    await renderButton(<Button label="Zapisz" loading testID="cta" />);
+    const spinner = screen.getByTestId('cta-spinner', { includeHiddenElements: true });
+    expect(spinner.parent).toHaveProp('aria-hidden', true);
   });
 });
