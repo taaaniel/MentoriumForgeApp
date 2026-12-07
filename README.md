@@ -37,7 +37,7 @@ AI agent → conversation → saved history → session analysis → editable fe
 | **Frontend Interview Coach** | Junior/Mid/Senior interviews: JS, TS, React, Angular, RxJS, HTTP, security, performance, a11y, architecture. One question at a time, follow-up questions. |
 | .NET Mentor, Study Assistant | Extra templates. You can create, clone and edit your own agents. |
 
-The app UI is currently in Polish (English localisation is planned).
+The designs are in English; the app UI currently ships in Polish (English localisation is planned).
 
 ## Look and feel
 
@@ -55,18 +55,20 @@ The design was created in Figma and is the source of truth for the UI; the code 
   </tr>
 </table>
 
-**The app (iOS, iPhone 16 Pro simulator):**
+**Key screens (design):**
 
 <table>
   <tr>
-    <th>Conversation with an agent</th>
-    <th>Learn — session history</th>
-    <th>Activity calendar</th>
+    <th>Voice session</th>
+    <th>Session report</th>
+    <th>Learn</th>
+    <th>Calendar</th>
   </tr>
   <tr>
-    <td><img src="docs/images/app-chat.png" alt="Conversation screen with the Frontend Interview Coach" width="240" /></td>
-    <td><img src="docs/images/app-learn.png" alt="Learn tab with session history and flashcards" width="240" /></td>
-    <td><img src="docs/images/app-calendar.png" alt="Calendar with learning days marked" width="240" /></td>
+    <td><img src="docs/images/figma-voice.png" alt="Voice session with the English Coach agent" width="190" /></td>
+    <td><img src="docs/images/figma-feedback.png" alt="Session report with AI assessment, pending memory and a suggested flashcard" width="190" /></td>
+    <td><img src="docs/images/figma-learn.png" alt="Learn hub with flashcards, knowledge map, goals and learning materials" width="190" /></td>
+    <td><img src="docs/images/figma-calendar.png" alt="Calendar with planned learning sessions" width="190" /></td>
   </tr>
 </table>
 
