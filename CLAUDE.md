@@ -524,6 +524,12 @@ Keep progress entries concise.
 
 Before ending a substantial session, leave enough information for another Claude Code session to resume without scanning the entire repository.
 
+## 14a. Repository language
+
+Everything committed to the repository is written in **English**: documentation (README, docs/, reports/), code, comments, commit messages and PR descriptions.
+
+Exception: user-facing app copy (the localized UI text in `src/features/*/strings.ts`, prompts and templates the AI uses with the user) stays in the app's language (Polish for now). Comments may quote those Polish UI labels.
+
 ## 15. Security
 
 - Never commit credentials.

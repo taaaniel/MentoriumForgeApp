@@ -1,46 +1,46 @@
-# Uruchamianie Mentorium Forge
+# Running Mentorium Forge
 
-## 1. Instalacja
+## 1. Install
 ```bash
 npm install
 ```
-Wymagania: Node 22+, telefon z aplikacją **Expo Go** (SDK 58) albo symulator iOS / emulator Androida.
+Requirements: Node 22+, a phone with **Expo Go** (SDK 58), or an iOS simulator / Android emulator.
 
-## 2. Aplikacja
+## 2. App
 ```bash
-npm start            # Metro + kod QR
-npm run ios          # symulator iOS
-npm run android      # emulator Androida
+npm start            # Metro + QR code
+npm run ios          # iOS simulator
+npm run android      # Android emulator
 ```
-- **iPhone / Android (fizyczny):** zainstaluj Expo Go, połącz telefon z tą samą siecią Wi-Fi co komputer, zeskanuj kod QR z terminala (iPhone: aparat, Android: Expo Go). Expo Go wystarcza do czatu tekstowego i pozostałych funkcji MVP. Systemowe rozpoznawanie mowy w czacie wymaga natywnego buildu aplikacji z pluginem `expo-speech-recognition`. Na urządzeniu zezwól aplikacji na użycie mikrofonu, a na iOS także na rozpoznawanie mowy. Lokalny build iOS z Expo SDK 58 wymaga Xcode 26.4 lub nowszego.
-- Po zmianie `babel.config.js` lub migracji uruchom raz `npx expo start --clear`.
-- Dane są lokalne (SQLite `mentorium.db`); klucze API tylko w SecureStore.
+- **Physical iPhone / Android:** install Expo Go, connect the phone to the same Wi-Fi network as the computer and scan the QR code from the terminal (iPhone: Camera app, Android: Expo Go). Expo Go is enough for text chat and the other MVP features. System speech recognition in voice chat needs a native build that includes the `expo-speech-recognition` plugin. On the device, allow microphone access and, on iOS, speech recognition. Local iOS builds with Expo SDK 58 require Xcode 26.4 or newer.
+- After changing `babel.config.js` or adding a migration, run `npx expo start --clear` once.
+- Data is stored locally (SQLite `mentorium.db`); API keys live only in SecureStore.
 
-## 3. Konfiguracja AI (w aplikacji)
-Onboarding → krok „Dostawca AI” albo **Więcej → Modele AI i integracje**:
-1. Wybierz typ (OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Studio, własny endpoint zgodny z OpenAI).
-2. Wpisz klucz API (zapisywany w SecureStore), wybierz model („Pobierz modele”), **Testuj połączenie**, ustaw jako domyślny.
-3. Czat głosowy domyślnie używa systemowego rozpoznawania mowy. Gdy systemowe rozpoznawanie jest niedostępne, można wybrać **Użyj transkrypcji dostawcy AI**. Ten tryb wysyła nagranie do skonfigurowanego dostawcy z obsługą transkrypcji, np. OpenAI.
+## 3. AI configuration (in the app)
+Onboarding → "AI provider" step, or **More → AI models and integrations** (Więcej → Modele AI i integracje):
+1. Pick a provider type (OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Studio, or a custom OpenAI-compatible endpoint).
+2. Enter the API key (stored in SecureStore), choose a model ("Fetch models"), tap **Test connection**, and set it as default.
+3. Voice chat uses system speech recognition by default. When it is unavailable you can opt in to **provider transcription**, which sends the recording to a configured provider that supports transcription (e.g. OpenAI).
 
-### Model lokalny (Ollama / LM Studio na komputerze)
-- **Ollama:** `OLLAMA_HOST=0.0.0.0 ollama serve`, pobierz model (`ollama pull <model>`). W aplikacji: typ Ollama, URL `http://<IP-komputera>:11434/v1`, bez klucza.
-- **LM Studio:** Developer → włącz serwer i „Serve on Local Network”. URL `http://<IP-komputera>:1234/v1`.
-- IP komputera: macOS `ipconfig getifaddr en0`. Telefon i komputer w tej samej sieci; zapora musi przepuszczać port.
-- iOS zapyta o dostęp do sieci lokalnej — zezwól. Android ma włączony ruch HTTP (cleartext) dla sieci lokalnej.
+### Local model (Ollama / LM Studio on your computer)
+- **Ollama:** `OLLAMA_HOST=0.0.0.0 ollama serve`, then pull a model (`ollama pull <model>`, e.g. `gemma3:27b`). In the app: type Ollama, URL `http://<computer-IP>:11434/v1`, no key. On the iOS simulator `http://localhost:11434/v1` works.
+- **LM Studio:** Developer → start the server and enable "Serve on Local Network". URL `http://<computer-IP>:1234/v1`.
+- Computer IP on macOS: `ipconfig getifaddr en0`. Phone and computer must be on the same network, and the firewall must allow the port.
+- iOS asks for local network access — allow it. Android has cleartext HTTP enabled for local networks.
 
 ## 4. Storybook
 ```bash
-npm run storybook          # przeglądarka: http://localhost:6006
-npm run build-storybook    # build statyczny → storybook-static/
-npm run storybook:ios      # Storybook na urządzeniu (trasa /storybook)
+npm run storybook          # browser: http://localhost:6006
+npm run build-storybook    # static build → storybook-static/
+npm run storybook:ios      # on-device Storybook (route /storybook)
 ```
 
-## 5. Testy i jakość
+## 5. Tests and quality
 ```bash
-npm run check      # typecheck + lint + testy jednostkowe/integracyjne
-npm test           # tylko Jest
+npm run check      # typecheck + lint + unit/integration tests
+npm test           # Jest only
 npx expo lint --no-cache
 ```
 
-## 6. Kopia zapasowa
-Więcej → Kopia zapasowa: eksport JSON (bez kluczy API) i import (zastępuje wszystkie dane po potwierdzeniu).
+## 6. Backup
+More → Backup: export JSON (without API keys) and import (replaces all data after confirmation).

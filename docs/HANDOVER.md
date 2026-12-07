@@ -3,7 +3,7 @@
 Updated: 2026-12-04. Detailed log: `docs/PROGRESS.md`. Run guide: `docs/RUNNING.md`. Decisions: `docs/DECISIONS.md`.
 
 ## State
-- Last commit: `5368c61` (init). **All MVP work since then is uncommitted** — commit/push only when the user asks (remote `origin` = github.com/taaaniel/MentoriumForgeApp, push needs the user's GitHub login).
+- Last commit: `7df6f69` (MVP), pushed to `origin/main` (github.com/taaaniel/MentoriumForgeApp) on 2026-12-07. GitHub token stored in macOS keychain → pushes work. Commit/push only when the user asks.
 - Gate: `CI=1 npm run check -- -- --watchman=false` → typecheck + lint + Jest **82 suites / 660 tests passing** (2026-12-04).
 - Works in code + tests: design system (atoms/molecules/organisms), SQLite/Drizzle data + backup, AI providers (OpenAI-compatible incl. Ollama/LM Studio, Anthropic, Gemini), domain learning loop (conversation → analysis → editable feedback → memory → next lesson context), onboarding, dashboard, agents, chat (text + voice), feedback, context inspector, learn tab, flashcards + FSRS + Anki export, goals/habits/reminders/calendar/stats, settings (providers, memory, skills, profile/theme, backup).
 - Voice: system speech recognition (`expo-speech-recognition`) by default → needs a native build (not Expo Go). Provider STT optional.
